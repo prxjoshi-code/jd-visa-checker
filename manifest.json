@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "JD Visa Checker",
+  "description": "Reads job descriptions and checks visa friendliness",
+  "version": "1.0",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": ["activeTab", "scripting"]
+}
